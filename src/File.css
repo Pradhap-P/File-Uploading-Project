@@ -1,0 +1,299 @@
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Inter", sans-serif;
+    background-color: #bbbbbb;
+}
+.body{
+    background-color: #ccc;
+}
+.main-box{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 10px;
+    padding: 15px 20px;
+    border-radius: 10px;
+    background-color: white;
+}
+.box10{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: white;
+}
+.symbol{
+    height: 25px;
+    width: 25px;
+    background-color: white;
+    border: none;
+}
+.text{
+    font-size: 15px;
+    font-weight: 600;
+    color: #333033;
+    background-color: white;
+}
+.text2{
+    font-size: 24px;
+    font-weight: 500;
+    color: #30333B;
+    background-color: white;
+}
+span{
+    font-size: 24px;
+    font-weight: 500;
+    color: #76819A;
+    background-color: white;
+}
+.ub{
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    outline: none;
+    border: none;
+    padding: 7px 15px;
+    border-radius: 5px;
+    
+}
+.box20{
+    position: fixed;
+    background-color: rgba(0, 0, 0,0.4);
+    top: -20px;
+    width: 100%;
+    height: 100%;
+    padding: 16px;
+}
+.text-Color{
+    margin-top: 8px;
+    color: #76819A;
+    font-size: 16px;
+    font-weight: 500;
+    background-color: white;
+}
+.data{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    background-color: rgba(0, 0, 0,0);
+}
+.form{
+    padding: 16px;
+    background-color:white;
+    margin: 20px 0px 0px;
+    border-radius: 10px;
+}
+.inside-box{
+    background-color: white;
+    width: 573px;
+}
+.inputContain{
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    margin-top: 20px;
+    border: 1px dashed  #9dd89f;
+    background-color: #fbfff5;
+    border-radius: 4px;
+}
+.center-box{
+    margin: 48px 0px;
+}
+.line{
+    margin-top: 16px;
+    border: none;
+    height: 1px;
+    background-color: #E7EAEE;
+}
+.plus-contain{
+    height:60px;
+    width: 60px;
+    background-color: #eafad8;
+    border-radius: 50%;
+    position: relative;
+}
+.pc{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 24px;
+    background-color: #fbfff5;
+}
+.plus{
+    top: 17px;
+    right: 17px;
+    height: 63px;
+    width: 63px;
+    background-color:#fbfff5 ;
+}
+.drag{
+    color: #30333B;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+    background-color: #fbfff5;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #fbfff5;
+}
+.fileContain{
+    display: flex;
+    justify-content: center;
+    background-color: #fbfff5;
+}
+.fileCon{
+    font-size: 14px;
+    font-weight: 400;
+    text-align: center;
+    color: #61a42b;
+    border-bottom:1px solid #61a42b;
+    width: 90px;
+    background-color: #fbfff5;
+}
+.button-Container{
+    margin-top: 20px;
+}
+.bs{
+    text-align: end;
+    background-color: white;
+}
+.back{
+    outline: none;
+    border: 1px solid #D9DEE4;
+    color: #7A23C0;
+    font-size: 14px;
+    font-weight: 400;
+    padding: 12px 40.5px;
+    border-radius: 8px;
+    margin-right: 15px;
+    background-color: white;
+}
+.save{
+    outline: none;
+    border: none;
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+    padding: 12px 40.5px;
+    background-color: #7a23c0;
+    border-radius: 8px;
+}
+.memory{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+}
+.support{
+    margin-top: 16px;
+    font-size: 12px;
+    font-weight: 400;
+    color: #303030;
+    background-color: white;
+}
+.scrolll::-webkit-scrollbar{
+    visibility: hidden;
+}
+/* Medium devices (tablets, 768px and up) */
+@media screen and (max-width: 1024px) {
+  .inside-box {
+    width: 90%;
+  }
+
+  .main-box {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .memory {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .back, .save {
+    padding: 10px 30px;
+    font-size: 13px;
+  }
+}
+
+/* Small devices (phones, 576px and down) */
+@media screen and (max-width: 576px) {
+  .text2,
+  span {
+    font-size: 18px;
+  }
+
+  .text {
+    font-size: 13px;
+  }
+
+  .symbol {
+    width: 20px;
+    height: 20px;
+    
+  }
+
+  .form {
+    /* margin: 0px; */
+    padding: 20px;
+  }
+  .data{
+    padding: 20px 30px 20px 20px;
+    width: fit-content;
+  }
+
+  .plus {
+    width: 48px;
+    height: 48px;
+  }
+
+  .center-box {
+    margin: 32px 0px;
+  }
+
+  .drag {
+    font-size: 12px;
+  }
+
+  .fileCon {
+    font-size: 12px;
+    width: 70px;
+  }
+
+  .ub {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+
+  .back, .save {
+    padding: 10px 24px;
+    font-size: 12px;
+  }
+
+  .inside-box {
+    width: 100%;
+  }
+
+  .box20 {
+    padding: 8px;
+  }
+
+  .main-box {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 10px;
+    gap: 10px;
+  }
+
+  .memory {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
